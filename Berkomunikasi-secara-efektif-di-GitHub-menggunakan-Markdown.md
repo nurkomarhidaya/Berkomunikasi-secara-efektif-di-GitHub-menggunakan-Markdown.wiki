@@ -108,20 +108,9 @@ Berikut adalah Markdown untuk daftar yang tidak berurutan:
 ```
 
 
-# Membangun tabel
+![image](https://github.com/user-attachments/assets/f4849b54-46dd-4574-ae98-d86c0d08f6f1)
 
-Anda dapat membuat tabel menggunakan kombinasi pipa () untuk jeda kolom dan tanda hubung () untuk menunjuk baris sebelumnya sebagai header.
-
-```
-First|Second
--|-
-1|2
-3|4
-```
-
-# Teks kutipan
-Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ()
-
+![image](https://github.com/user-attachments/assets/2ff62d67-dcb4-41c7-9350-bbc564456374)
 
 ![image](https://github.com/user-attachments/assets/92bfdb02-4204-4b6a-b188-4b5904e0f3b3)
 
