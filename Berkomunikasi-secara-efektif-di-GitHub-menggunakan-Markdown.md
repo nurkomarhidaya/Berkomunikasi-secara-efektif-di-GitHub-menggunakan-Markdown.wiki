@@ -110,7 +110,7 @@ Berikut adalah Markdown untuk daftar yang tidak berurutan:
 
 ## Membangun tabel
 
-Anda dapat membuat tabel menggunakan kombinasi pipa () untuk jeda kolom dan tanda hubung () untuk menunjuk baris sebelumnya sebagai header.|-
+Anda dapat membuat tabel menggunakan kombinasi pipa () untuk jeda kolom dan tanda hubung () untuk menunjuk baris sebelumnya sebagai header.
 
 ```
 First|Second
