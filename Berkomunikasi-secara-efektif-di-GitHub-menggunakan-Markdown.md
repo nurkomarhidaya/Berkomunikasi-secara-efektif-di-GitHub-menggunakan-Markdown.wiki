@@ -33,7 +33,7 @@ This is also _italic_ text.
 ```
 > Ini adalah teks miring. Ini juga teks miring.
 
-Buat teks tebal dengan menggunakan dua tanda bintang () atau dua garis bawah ().**__
+Buat teks tebal dengan menggunakan dua tanda bintang () atau dua garis bawah ().
 
 ```
 This is **bold** text.
@@ -124,9 +124,9 @@ First|Second
 
 Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ()
 
-``
+```
 > This is quoted text.
-``
+```
 
 
 ## Isi celah dengan HTML sebaris
