@@ -67,7 +67,7 @@ HTML menyediakan judul konten seperti tag. Di Markdown, ini didukung melalui sim
 ```
 Ini adalah teks H6
 
-## Tautan ke gambar dan situs
+# Tautan ke gambar dan situs
 
 Link gambar dan situs menggunakan sintaks yang serupa.
 ``
@@ -78,7 +78,7 @@ Link gambar dan situs menggunakan sintaks yang serupa.
 [Link to Microsoft Training](/training)
 ```
 
-## Buat daftar
+# Buat daftar
 
 Anda dapat menentukan daftar yang diurutkan atau tidak berurutan. Anda juga dapat menentukan item berlapis melalui lekukan.
 
@@ -108,7 +108,7 @@ Berikut adalah Markdown untuk daftar yang tidak berurutan:
 ```
 
 
-## Membangun tabel
+# Membangun tabel
 
 Anda dapat membuat tabel menggunakan kombinasi pipa () untuk jeda kolom dan tanda hubung () untuk menunjuk baris sebelumnya sebagai header.
 
@@ -119,7 +119,7 @@ First|Second
 3|4
 ```
 
-## Teks kutipan
+# Teks kutipan
 
 Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ()
 
