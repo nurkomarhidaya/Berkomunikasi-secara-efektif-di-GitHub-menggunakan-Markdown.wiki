@@ -86,6 +86,7 @@ Anda dapat menentukan daftar yang diurutkan atau tidak berurutan. Anda juga dapa
 * Daftar yang tidak berurutan dapat menggunakan tanda bintang atau tanda hubung ().-
 
 Berikut Markdown untuk daftar yang diurutkan:
+
 ```
 1. First
 1. Second
@@ -98,18 +99,14 @@ Hasil:
 > Ketiga
 
 Berikut adalah Markdown untuk daftar yang tidak berurutan:
+
 ```
-- First
-  - Nested
-- Second
-- Third
+ - First
+   - Nested
+ - Second
+ - Third
 ```
 
-> Pertama
-> Bersarang
-> Kedua
-> Ketiga
-> Memban
 
 ## Membangun tabel
 
@@ -127,8 +124,16 @@ First|Second
 ## Teks kutipan
 
 Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ().>
+
 ```
 > This is quoted text.
 ```
+
+Ini adalah teks yang dikutip.
+
+## Isi celah dengan HTML sebaris
+
+
+
 
 
