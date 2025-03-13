@@ -120,12 +120,8 @@ First|Second
 ```
 
 # Teks kutipan
-
 Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ()
 
-```
- This is quoted text.
-```
 
 ![image](https://github.com/user-attachments/assets/92bfdb02-4204-4b6a-b188-4b5904e0f3b3)
 
