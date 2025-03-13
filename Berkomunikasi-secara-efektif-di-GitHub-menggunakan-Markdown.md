@@ -118,18 +118,16 @@ First|Second
 1|2
 3|4
 ```
-
 ![image](https://github.com/user-attachments/assets/be0282ae-e1d6-43cd-9513-7765534773a8)
 
 ## Teks kutipan
-
 Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ().>
 
 ```
 > This is quoted text.
 ```
 
-Ini adalah teks yang dikutip.
+> Ini adalah teks yang dikutip.
 
 ## Isi celah dengan HTML sebaris
 
