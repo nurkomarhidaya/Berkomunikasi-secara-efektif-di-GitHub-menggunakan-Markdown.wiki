@@ -126,3 +126,20 @@ Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ()
 ```
  This is quoted text.
 ```
+
+![image](https://github.com/user-attachments/assets/92bfdb02-4204-4b6a-b188-4b5904e0f3b3)
+
+![image](https://github.com/user-attachments/assets/fb7fea90-57ef-4cfd-836f-d101f804d9e7)
+
+![image](https://github.com/user-attachments/assets/20085692-fb75-4c6d-a811-9b8ed8bb92b7)
+
+## Masalah tautan silang dan permintaan pull
+
+GFM mendukung berbagai format kode pendek untuk memudahkan menautkan ke masalah dan permintaan pull. Cara termudah untuk melakukannya adalah dengan menggunakan format , seperti . GitHub secara otomatis menyesuaikan tautan yang lebih panjang ke format ini jika Anda menempelkannya. Ada juga konvensi tambahan yang dapat Anda ikuti, seperti jika Anda bekerja dengan alat lain atau ingin menentukan proyek/cabang lain.#ID#3602
+
+![image](https://github.com/user-attachments/assets/c9c7119b-be8c-4a5f-95d1-ad3ab31f8be2)
+
+Untuk informasi selengkapnya, lihat artikel Referensi dan URL yang ditautkan otomatis di unit Ringkasan modul ini.
+
+## Menautkan commit tertentu
+
