@@ -126,12 +126,6 @@ Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ().>
 ```
 > This is quoted text.
 ```
-
 > Ini adalah teks yang dikutip.
 
 ## Isi celah dengan HTML sebaris
-
-
-
-
-
