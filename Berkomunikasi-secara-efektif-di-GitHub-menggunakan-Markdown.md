@@ -82,6 +82,7 @@ Link gambar dan situs menggunakan sintaks yang serupa.
 ## Buat daftar
 
 Anda dapat menentukan daftar yang diurutkan atau tidak berurutan. Anda juga dapat menentukan item berlapis melalui lekukan.
+
 * Daftar berurutan dimulai dengan angka.
 * Daftar yang tidak berurutan dapat menggunakan tanda bintang atau tanda hubung ().-
 
