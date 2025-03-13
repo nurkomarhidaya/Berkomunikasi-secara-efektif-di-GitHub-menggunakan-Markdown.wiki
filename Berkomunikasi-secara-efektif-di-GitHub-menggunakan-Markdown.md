@@ -58,21 +58,14 @@ Untuk menggunakan tanda bintang literal, awali dengan karakter escape; di GFM, i
 > _This semua **polos** text_.
 
 
-## Mendeklarasikan judul
-
-HTML menyediakan judul konten seperti tag. Di Markdown, ini didukung melalui simbol #. Cukup gunakan satu # untuk setiap level judul dari 1 hingga 6.<h1>
-
-```
-###### This is H6 text
-```
-Ini adalah teks H6
-
-# Tautan ke gambar dan situs
+![image](https://github.com/user-attachments/assets/90df518e-88ea-4a22-b241-a02b7587cf47)
 
 
-# Buat daftar
+![image](https://github.com/user-attachments/assets/0ba637c3-1e3f-46bc-9b03-afb72ddc4bb3)
 
+![image](https://github.com/user-attachments/assets/7cc8527f-3f86-4ff9-9e32-5d2a1db3798c)
 
+![image](https://github.com/user-attachments/assets/ecfc7f43-ceb7-4a9e-a87d-e1d58e3ed961)
 
 ![image](https://github.com/user-attachments/assets/f4849b54-46dd-4574-ae98-d86c0d08f6f1)
 
