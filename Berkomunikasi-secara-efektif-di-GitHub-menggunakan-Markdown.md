@@ -69,43 +69,9 @@ Ini adalah teks H6
 
 # Tautan ke gambar dan situs
 
-Link gambar dan situs menggunakan sintaks yang serupa.
-``
-![Link an image.](/learn/azure-devops/shared/media/mara.png)
-```
-
-```
-[Link to Microsoft Training](/training)
-```
 
 # Buat daftar
 
-Anda dapat menentukan daftar yang diurutkan atau tidak berurutan. Anda juga dapat menentukan item berlapis melalui lekukan.
-
-  * Daftar berurutan dimulai dengan angka.
-  * Daftar yang tidak berurutan dapat menggunakan tanda bintang atau tanda hubung ()
-
-Berikut Markdown untuk daftar yang diurutkan:
-
-```
-1. First
-1. Second
-1. Third
-```
-
-Hasil:
-> Pertama
-> Kedua
-> Ketiga
-
-Berikut adalah Markdown untuk daftar yang tidak berurutan:
-
-```
- - First
-   - Nested
- - Second
- - Third
-```
 
 
 ![image](https://github.com/user-attachments/assets/f4849b54-46dd-4574-ae98-d86c0d08f6f1)
