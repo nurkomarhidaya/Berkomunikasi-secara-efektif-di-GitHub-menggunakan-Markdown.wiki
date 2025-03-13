@@ -87,3 +87,15 @@ Untuk informasi selengkapnya, lihat artikel Referensi dan URL yang ditautkan oto
 
 ## Menautkan commit tertentu
 
+Anda dapat menautkan ke commit dengan menempelkan ID-nya atau hanya menggunakan algoritma hash aman (SHA).
+
+![image](https://github.com/user-attachments/assets/f9c3e0aa-80b1-48e9-bf58-33ba7049225d)
+
+![image](https://github.com/user-attachments/assets/22573cc6-407d-4145-9cd3-3455e5acb235)
+
+![image](https://github.com/user-attachments/assets/b2eadabb-427c-4e88-acb8-a6fe6d3fc08b)
+
+![image](https://github.com/user-attachments/assets/71481f76-5561-43a9-bc25-a048b60f2a68)
+
+
+
