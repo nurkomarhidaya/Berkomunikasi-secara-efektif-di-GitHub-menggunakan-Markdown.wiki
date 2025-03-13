@@ -77,14 +77,13 @@ Link gambar dan situs menggunakan sintaks yang serupa.
 ```
 [Link to Microsoft Training](/training)
 ```
-[Tautan ke Pelatihan Microsoft](https://learn.microsoft.com/en-us/training)
 
 ## Buat daftar
 
 Anda dapat menentukan daftar yang diurutkan atau tidak berurutan. Anda juga dapat menentukan item berlapis melalui lekukan.
 
-* Daftar berurutan dimulai dengan angka.
-* Daftar yang tidak berurutan dapat menggunakan tanda bintang atau tanda hubung ().-
+  * Daftar berurutan dimulai dengan angka.
+  * Daftar yang tidak berurutan dapat menggunakan tanda bintang atau tanda hubung ()
 
 Berikut Markdown untuk daftar yang diurutkan:
 
@@ -125,9 +124,9 @@ First|Second
 
 Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ()
 
-```
+``
 > This is quoted text.
-```
+``
 
 
 ## Isi celah dengan HTML sebaris
