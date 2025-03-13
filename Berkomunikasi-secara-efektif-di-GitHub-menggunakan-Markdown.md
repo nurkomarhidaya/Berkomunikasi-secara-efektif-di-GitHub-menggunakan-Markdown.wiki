@@ -120,7 +120,7 @@ First|Second
 ```
 
 ## Teks kutipan
-Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ().>
+Anda dapat membuat kutipan blok menggunakan karakter yang lebih besar dari ()
 
 ```
 > This is quoted text.
